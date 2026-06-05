@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho Individual - [Alberto Ramiro Francisco]</title>
+    
+    <!--  Ligação do CSS ao HTML -->
+    <link rel="stylesheet"
+href="index.css">
+
+    <!--  MathJax para fórmulas matemáticas -->
+    <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+    <!-- Cabeçalho-->
+    <header>
+        <h1>O Meu Projecto de HTML</h1>
+        <p>Disciplina: Computadores no Ensino</p>
+    </header>
+
+     <!-- Corpo do texto-->
+    <section class="card">
+        <h2>Sobre o Trabalho</h2>
+        <p>
+        Este site foi desenvolvido para demonstrar competências em estruturação HTML, estilização moderna
+        com CSS e hospedagem via Github Pages. Durante o processo, compreendi a lógica por de trás da construção
+        de interfaces web, percebendo que criar layouts fluidos é desafio estimulante e totalmente acessível.
+    </p>
+    </section>
+
+    <section class="card">
+        <h3>Onde se aplica a fórmula de Pitágoras?</h3>
+        <p> A famosa fórmula matemática utilizada para encontrar os lados de um triângulo rectângulo 
+        não serve apenas para passar nos exames escolares. Ela é uma das ferramentas mais aplicadas no mundo real.</p>
+
+        <div class="formula-box">
+            $$CO^2 + CA^2 = H^2$$
+        </div>
+        <p>Abaixo estão as principais áreas onde este cálculo é fundamental no nosso dia a dia:</p>
+        <div class="card">
+            <p><strong> 1. Navegação, mapas e GPS:</strong>
+            Permite calcular a distância mais curta entre dois pontos no globo espacial através de coordenadas.</p>
+        </div>
+
+        <div class="card">
+        <p> <strong> 2. Construção civil e Arquitetura:</strong> Essencial para garantir ângulos rectos perfeitos em paredes e
+        fundações.</p>
+        </div>
+
+        <div class="card">
+        <p> <strong> 3. Desenvolivimento de jogos e Animação 3D:</strong> Usado para calcular a distância e colisões entre 
+        objectos num ambiente virtual.</p>
+        </div>
+
+        <div class="card">
+        <p> <strong> 4. Topografia e Medição de Terrenos:</strong> Ajuda a calcular a inclinação de terrenos e montanhas de forma
+        indirecta.</p>
+        </div>
+    </section>
+
+    <section style="text-align: center;">
+        <h2>Informações do estudante</h2>
+        <button id="btnEquipa" class="btn-equipa">Ver dados</button>    
+    </section>
+
+    <!-- Estrutura da Janela Modal -->
+    <div id="modalEquipa" class="modal">
+        <div class="modal-content">
+            <span id="fecharModal" style="float:right; cursor:pointer; font-weight:bold;">&times;</span>
+            <h2>Dados do Autor</h2>
+            <p>Nome: Alberto Ramiro Francisco</p>
+            <p>Curso: Ensino da Matemática</p>
+            <p>Turma: 4ºAno</p>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer style="text-align: center;">
+        <p>@ 2026 - Website Académico</p>
+        <p>Para mais informações entre em contacto pelo indereço abaixo:</p>
+        <p>E-mail: <a href="mailto:albertoempapye@gmail.com" class="footer-link">albertoempapye@gmail.com</a></p>
+    </footer>
+
+    <!--  Ligação ao ficheiro JavaScript -->
+    <script src="index.js" defer></script>
+</body>
+</html>
